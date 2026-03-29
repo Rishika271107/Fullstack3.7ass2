@@ -1,0 +1,1 @@
+This file is added only to create a pull request for the user registration assignment.
